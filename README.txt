@@ -1,0 +1,3 @@
+THE BUDGET KITCHEN 5.0
+Export your V4 backup first.
+Free hosting option: create a GitHub repository, upload index.html, manifest.webmanifest, sw.js and both PNG icons to its root. In Settings > Pages choose Deploy from a branch, main / root, Save. Open the HTTPS Pages URL once deployed. On Android Chrome use Install app or Add to Home screen; on desktop Chrome/Edge use the install option. Import your V4 backup in My cookbook. Keep the same URL for updates and export backups regularly. Offline use requires a successful first online load. Data stays on each device/browser; no automatic sync. For updates increment the cache name in sw.js and replace files at the same URL. Close all app windows and reopen after an update.
